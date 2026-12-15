@@ -11,8 +11,9 @@ body:
     id: build
     attributes:
       label: Build
-      description: The build number shown on the title page and the server page (for example "Build 8883").
-      placeholder: Build 8883
+      description: The build number shown on the title page. It is filled in with the newest build; change it if your game shows another number.
+      placeholder: Build 13556
+      value: Build 13556
     validations:
       required: true
   - type: textarea
