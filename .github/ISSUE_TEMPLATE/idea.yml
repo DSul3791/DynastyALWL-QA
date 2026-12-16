@@ -8,8 +8,8 @@ body:
     attributes:
       label: Build
       description: The build number shown on the title page. It is filled in with the newest build; change it if your game shows another number.
-      placeholder: Build 13556
-      value: Build 13556
+      placeholder: Build 13643
+      value: Build 13643
     validations:
       required: false
   - type: textarea
